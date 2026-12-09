@@ -38,3 +38,55 @@ The reason for doing this is that many architectural problems are difficult to i
 There will be no requirement for backwards compatibility between versions, and we will not commit to any particular architecture simply because it was used in a previous version.
 
 The exact scope and implementation of each version will be determined throughout development.
+
+
+## Principles
+### 1. Every program is an isolated environment.
+<img width="720" height="220" alt="motion-01-isolation" src="https://github.com/user-attachments/assets/e9df5347-acb9-4a19-ab66-9ae1cb6e3114" />
+
+Calculator does not need access to your storage.
+
+### 2. Do one thing, implement it once.
+<img width="720" height="220" alt="motion-02-implement-once" src="https://github.com/user-attachments/assets/4ea7ac60-3065-4365-bbac-f79c29181b73" />
+
+"Let's have 10 ways we can search for a file, one fore every language implementation"
+
+### 3. Share memory, not messages
+<img width="720" height="220" alt="motion-03-shared-memory" src="https://github.com/user-attachments/assets/3790a08c-7a3c-4c03-954e-ea5b61f95d87" />
+
+Why pack, copy, send and unpack information that already exists in memory?
+
+### 4. Preserve the structure of information.
+<img width="720" height="220" alt="motion-04-preserve-structure" src="https://github.com/user-attachments/assets/796425fe-7b9b-424f-bead-7e326b092b5e" />
+
+A table and a graph of that table are not two different pieces of information.
+
+### 5. Information has identity, not location.
+<img width="720" height="220" alt="motion-05-object-identity" src="https://github.com/user-attachments/assets/30bd80ad-ec59-40fd-be77-0aa68fd8f611" />
+
+"Congratulations, you renamed a folder. Now half your references are broken."
+
+### 6. Keep privileged execution to a minimum.
+<img width="640" height="210" alt="principle-06-least-privilege" src="https://github.com/user-attachments/assets/4640fd4d-4608-4cfe-9b9d-177a386cd57f" />
+
+Can't play an audio file without the keys to the entire operating system, can we?
+
+### 7. Abstract hardware without concealing its capabilities.
+<img width="720" height="220" alt="motion-07-hardware-capabilities" src="https://github.com/user-attachments/assets/a52e6cca-3335-4e52-b725-8ac119ae80a5" />
+
+"Let's buy more powerful hardware and then abstract away everything that makes it powerful."
+
+### 8. Allocate resources according to importance.
+<img width="720" height="240" alt="principle-08-task-list" src="https://github.com/user-attachments/assets/ecb719f6-3506-4907-beea-bac2f4650e66" />
+
+Surely an application you haven't touched in three hours deserves the same attention as the one you're using.
+
+### 9. One interface, one implementation path.
+<img width="720" height="220" alt="motion-09-direct-implementation" src="https://github.com/user-attachments/assets/763d9d98-6816-4eea-acfe-09218eb90a93" />
+
+An abstraction for an abstraction that abstracts another abstraction. Now that's engineering.
+
+### 10. Never inherit without justification
+<img width="720" height="250" alt="principle-10-simplified-stack" src="https://github.com/user-attachments/assets/116a9f77-bfa2-43b2-beac-dc7c40777dd8" />
+
+"We've been doing it this way for 50 years. Why start thinking now?"
